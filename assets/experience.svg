@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img">
+<style>
+.mono{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}
+.lbl{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace;font-size:11px;letter-spacing:3px;fill:#ff3b3b;font-weight:700}
+.muted{fill:#8892a0}
+.dash{stroke-dasharray:4 6;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes ring{0%{r:6;opacity:.9}100%{r:70;opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.tl{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.4s ease-out .2s forwards}@keyframes draw{to{stroke-dashoffset:0}}</style>
+<defs>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#ff3b3b" stroke-opacity=".07"/>
+  </pattern>
+  <linearGradient id="fire" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff3b3b"/><stop offset=".5" stop-color="#ff8a4c"/><stop offset="1" stop-color="#b91c1c"/>
+  </linearGradient>
+  <linearGradient id="fireh" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0">
+    <stop offset="0" stop-color="#ff3b3b"/><stop offset=".6" stop-color="#ff8a4c"/><stop offset="1" stop-color="#ffb800"/>
+  </linearGradient>
+  <linearGradient id="hot" x1="0" x2="1">
+    <stop offset="0" stop-color="#ff006e"/><stop offset="1" stop-color="#ffb800"/>
+  </linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#ff3b3b" stop-opacity=".35"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  
+</defs>
+<rect x="1" y="1" width="998" height="258" rx="18" fill="#0d0d14" stroke="#ff3b3b" stroke-opacity=".28"/>
+<rect x="1" y="1" width="998" height="258" rx="18" fill="url(#grid)"/>
+<text class="lbl" x="28" y="40">EXPERIENCE · INTERNSHIPS</text><text class="mono" x="954" y="40" font-size="13" fill="#ff3b3b">&gt;<tspan style="animation:blink 1s steps(1) infinite">_</tspan></text>
+<line class="tl" x1="60" y1="130" x2="940" y2="130" stroke="url(#fireh)" stroke-width="2"/><g style="animation:rise .6s ease-out 0.40s both"><circle cx="130" cy="130" r="9" fill="#0d0d14" stroke="#ff3b3b" stroke-width="2.5"/><circle cx="130" cy="130" r="3.5" fill="#ff3b3b"/><text class="mono" x="130" y="96" font-size="11" letter-spacing="2" fill="#ff3b3b" font-weight="700" text-anchor="middle">JUL 2026</text><text class="sans" x="130" y="172" font-size="16" font-weight="700" fill="#e0e0e0" text-anchor="middle">InGage Technologies</text><text class="mono" x="130" y="194" font-size="10.5" fill="#8892a0" text-anchor="middle">XR | AR | VR | Metaverse Intern</text></g><g style="animation:rise .6s ease-out 0.75s both"><circle cx="377" cy="130" r="9" fill="#0d0d14" stroke="#ff8a4c" stroke-width="2.5"/><circle cx="377" cy="130" r="3.5" fill="#ff8a4c"/><text class="mono" x="377" y="96" font-size="11" letter-spacing="2" fill="#ff8a4c" font-weight="700" text-anchor="middle">DEC 26 – JAN 27</text><text class="sans" x="377" y="172" font-size="16" font-weight="700" fill="#e0e0e0" text-anchor="middle">Cognifyz IT Solutions</text><text class="mono" x="377" y="194" font-size="10.5" fill="#8892a0" text-anchor="middle">Full Stack Development Intern</text></g><g style="animation:rise .6s ease-out 1.10s both"><circle cx="624" cy="130" r="9" fill="#0d0d14" stroke="#ffb800" stroke-width="2.5"/><circle cx="624" cy="130" r="3.5" fill="#ffb800"/><text class="mono" x="624" y="96" font-size="11" letter-spacing="2" fill="#ffb800" font-weight="700" text-anchor="middle">DEC 26 – JAN 27</text><text class="sans" x="624" y="172" font-size="16" font-weight="700" fill="#e0e0e0" text-anchor="middle">InAmigos Foundation</text><text class="mono" x="624" y="194" font-size="10.5" fill="#8892a0" text-anchor="middle">Web Development Intern</text></g><g style="animation:rise .6s ease-out 1.45s both"><circle cx="871" cy="130" r="9" fill="#0d0d14" stroke="#ff006e" stroke-width="2.5"/><circle cx="871" cy="130" r="3.5" fill="#ff006e"/><text class="mono" x="871" y="96" font-size="11" letter-spacing="2" fill="#ff006e" font-weight="700" text-anchor="middle">AUG – SEP 2025</text><text class="sans" x="871" y="172" font-size="16" font-weight="700" fill="#e0e0e0" text-anchor="middle">SoftServe Hub</text><text class="mono" x="871" y="194" font-size="10.5" fill="#8892a0" text-anchor="middle">Data Analytics · Best Performer</text></g><circle cx="130" cy="130" r="16" fill="none" stroke="#ff3b3b" style="animation:pulse 1.8s infinite"/><text class="mono" x="130" y="226" font-size="9.5" fill="#ff3b3b" text-anchor="middle" letter-spacing="2">★ HIGHLIGHT</text>
+</svg>

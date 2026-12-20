@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img">
+<style>
+.mono{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}
+.lbl{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace;font-size:11px;letter-spacing:3px;fill:#ff3b3b;font-weight:700}
+.muted{fill:#8892a0}
+.dash{stroke-dasharray:4 6;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes ring{0%{r:6;opacity:.9}100%{r:70;opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.st0{animation:stp 4.5s ease-in-out 0.0s infinite}.st1{animation:stp 4.5s ease-in-out 0.9s infinite}.st2{animation:stp 4.5s ease-in-out 1.8s infinite}.st3{animation:stp 4.5s ease-in-out 2.7s infinite}.st4{animation:stp 4.5s ease-in-out 3.6s infinite}@keyframes stp{0%,20%{stroke-opacity:1;filter:none}28%,100%{stroke-opacity:.3}}</style>
+<defs>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#ff3b3b" stroke-opacity=".07"/>
+  </pattern>
+  <linearGradient id="fire" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff3b3b"/><stop offset=".5" stop-color="#ff8a4c"/><stop offset="1" stop-color="#b91c1c"/>
+  </linearGradient>
+  <linearGradient id="fireh" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0">
+    <stop offset="0" stop-color="#ff3b3b"/><stop offset=".6" stop-color="#ff8a4c"/><stop offset="1" stop-color="#ffb800"/>
+  </linearGradient>
+  <linearGradient id="hot" x1="0" x2="1">
+    <stop offset="0" stop-color="#ff006e"/><stop offset="1" stop-color="#ffb800"/>
+  </linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#ff3b3b" stop-opacity=".35"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  
+</defs>
+<rect x="1" y="1" width="998" height="248" rx="18" fill="#0d0d14" stroke="#ff3b3b" stroke-opacity=".28"/>
+<rect x="1" y="1" width="998" height="248" rx="18" fill="url(#grid)"/>
+<text class="lbl" x="28" y="40">HAZARD SYSTEM · FROM CAMERA TO DRIVER</text><text class="mono" x="954" y="40" font-size="13" fill="#ff3b3b">&gt;<tspan style="animation:blink 1s steps(1) infinite">_</tspan></text>
+<rect class="st0" x="28.0" y="70" width="174.4" height="96" rx="12" fill="#120a0c" stroke="#ff3b3b" stroke-width="1.6" stroke-opacity=".3"/><text class="mono" x="42.0" y="94" font-size="10" fill="#ff3b3b" font-weight="700">01</text><text class="sans" x="115.2" y="124" font-size="15" font-weight="700" fill="#e0e0e0" text-anchor="middle">See</text><text class="mono" x="115.2" y="146" font-size="10" fill="#8892a0" text-anchor="middle">camera feed</text><path d="M205.4 118 h10" class="dash" stroke="#ff8a4c" stroke-width="2"/><path d="M214.4 114 l5 4 l-5 4" fill="#ff8a4c"/><rect class="st1" x="220.4" y="70" width="174.4" height="96" rx="12" fill="#120a0c" stroke="#ff3b3b" stroke-width="1.6" stroke-opacity=".3"/><text class="mono" x="234.4" y="94" font-size="10" fill="#ff3b3b" font-weight="700">02</text><text class="sans" x="307.6" y="124" font-size="15" font-weight="700" fill="#e0e0e0" text-anchor="middle">Track</text><text class="mono" x="307.6" y="146" font-size="10" fill="#8892a0" text-anchor="middle">vehicles + distance</text><path d="M397.8 118 h10" class="dash" stroke="#ff8a4c" stroke-width="2"/><path d="M406.8 114 l5 4 l-5 4" fill="#ff8a4c"/><rect class="st2" x="412.8" y="70" width="174.4" height="96" rx="12" fill="#120a0c" stroke="#ff3b3b" stroke-width="1.6" stroke-opacity=".3"/><text class="mono" x="426.8" y="94" font-size="10" fill="#ff3b3b" font-weight="700">03</text><text class="sans" x="500.0" y="124" font-size="15" font-weight="700" fill="#e0e0e0" text-anchor="middle">Judge</text><text class="mono" x="500.0" y="146" font-size="10" fill="#8892a0" text-anchor="middle">time to impact</text><path d="M590.2 118 h10" class="dash" stroke="#ff8a4c" stroke-width="2"/><path d="M599.2 114 l5 4 l-5 4" fill="#ff8a4c"/><rect class="st3" x="605.2" y="70" width="174.4" height="96" rx="12" fill="#120a0c" stroke="#ff3b3b" stroke-width="1.6" stroke-opacity=".3"/><text class="mono" x="619.2" y="94" font-size="10" fill="#ff3b3b" font-weight="700">04</text><text class="sans" x="692.4" y="124" font-size="15" font-weight="700" fill="#e0e0e0" text-anchor="middle">Broadcast</text><text class="mono" x="692.4" y="146" font-size="10" fill="#8892a0" text-anchor="middle">LoRa radio tag</text><path d="M782.6 118 h10" class="dash" stroke="#ff8a4c" stroke-width="2"/><path d="M791.6 114 l5 4 l-5 4" fill="#ff8a4c"/><rect class="st4" x="797.6" y="70" width="174.4" height="96" rx="12" fill="#120a0c" stroke="#ff3b3b" stroke-width="1.6" stroke-opacity=".3"/><text class="mono" x="811.6" y="94" font-size="10" fill="#ff3b3b" font-weight="700">05</text><text class="sans" x="884.8" y="124" font-size="15" font-weight="700" fill="#e0e0e0" text-anchor="middle">Warn</text><text class="mono" x="884.8" y="146" font-size="10" fill="#8892a0" text-anchor="middle">nearby drivers</text><rect x="28" y="186" width="944" height="38" rx="10" fill="#0f0a0d" stroke="#ff3b3b" stroke-opacity=".2"/><text class="mono" x="500.0" y="210" font-size="11.5" letter-spacing="3" fill="#8892a0" text-anchor="middle">WORKS OFF-GRID · BENCH-TESTED WITH ZERO PACKETS LOST</text>
+</svg>
