@@ -14,9 +14,9 @@
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 
-.m1{animation:pulse 3s infinite}.m2{animation:pulse 3s 1s infinite}.m3{animation:pulse 3s 2s infinite}
-.bub{animation:bub 6s ease-in-out infinite}
-@keyframes bub{0%,10%{opacity:0;transform:translateY(6px)}20%,80%{opacity:1;transform:none}90%,100%{opacity:0}}
+.sweep{animation:sweep 5s ease-in-out infinite}
+@keyframes sweep{0%,100%{transform:translateY(0)}50%{transform:translateY(104px)}}
+.f1{animation:pulse 2.4s infinite}.f2{animation:pulse 2.4s .8s infinite}
 </style>
 <defs>
   <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
@@ -39,15 +39,18 @@
 </defs>
 <rect x="1" y="1" width="498" height="268" rx="18" fill="#0d0d14" stroke="#ff3b3b" stroke-opacity=".28"/>
 <rect x="1" y="1" width="498" height="268" rx="18" fill="url(#grid)"/>
-<text class="lbl" x="28" y="40">MARKETPLACE · AI</text><text class="mono" x="454" y="40" font-size="13" fill="#ff3b3b">&gt;<tspan style="animation:blink 1s steps(1) infinite">_</tspan></text>
+<text class="lbl" x="28" y="40">FULL STACK · DOCUMENT AI</text><text class="mono" x="454" y="40" font-size="13" fill="#ff3b3b">&gt;<tspan style="animation:blink 1s steps(1) infinite">_</tspan></text>
 
-<text class="mono" x="40" y="70" font-size="9.5" fill="#8892a0">FARMERS</text>
-<rect x="40" y="82" width="120" height="32" rx="6" fill="#140b0e" stroke="#ff8a4c" stroke-opacity=".6"/><text class="mono" x="54" y="102" font-size="11" fill="#e0e0e0">Rice</text><path class="m1" d="M160 98 C 250 98, 250 144, 340 144" fill="none" stroke="#ff3b3b" stroke-width="1.6" stroke-dasharray="4 5"/><rect x="40" y="128" width="120" height="32" rx="6" fill="#140b0e" stroke="#ff8a4c" stroke-opacity=".6"/><text class="mono" x="54" y="148" font-size="11" fill="#e0e0e0">Tomato</text><path class="m2" d="M160 144 C 250 144, 250 144, 340 144" fill="none" stroke="#ff3b3b" stroke-width="1.6" stroke-dasharray="4 5"/><rect x="40" y="174" width="120" height="32" rx="6" fill="#140b0e" stroke="#ff8a4c" stroke-opacity=".6"/><text class="mono" x="54" y="194" font-size="11" fill="#e0e0e0">Banana</text><path class="m3" d="M160 190 C 250 190, 250 144, 340 144" fill="none" stroke="#ff3b3b" stroke-width="1.6" stroke-dasharray="4 5"/>
-<rect x="340" y="112" width="120" height="64" rx="10" fill="#140b0e" stroke="#ffb800" stroke-width="1.6"/>
-<text class="mono" x="400" y="140" font-size="11" fill="#e0e0e0" text-anchor="middle">Buyer</text>
-<text class="mono" x="400" y="158" font-size="9.5" fill="#8892a0" text-anchor="middle">best match</text>
-<g class="bub"><rect x="340" y="62" width="120" height="34" rx="10" fill="#ff3b3b" fill-opacity=".14" stroke="#ff3b3b" stroke-opacity=".6"/>
-<text class="mono" x="400" y="83" font-size="10.5" fill="#e0e0e0" text-anchor="middle">EN · TA · HI</text></g>
-<text class="mono" x="28" y="246" font-size="11" fill="#8892a0">farm to buyer, explained matches, any language</text>
+<rect x="46" y="64" width="160" height="142" rx="10" fill="#120a0c" stroke="#ff3b3b" stroke-width="1.6"/>
+<rect class="" x="62" y="84" width="120" height="7" rx="3.5" fill="#8892a0" fill-opacity="0.4"/><rect class="" x="62" y="102" width="98" height="7" rx="3.5" fill="#8892a0" fill-opacity="0.4"/><rect class="f1" x="62" y="120" width="126" height="7" rx="3.5" fill="#ffb800" fill-opacity="0.9"/><rect class="" x="62" y="138" width="84" height="7" rx="3.5" fill="#8892a0" fill-opacity="0.4"/><rect class="f2" x="62" y="156" width="116" height="7" rx="3.5" fill="#ff3b3b" fill-opacity="0.9"/><rect class="" x="62" y="174" width="104" height="7" rx="3.5" fill="#8892a0" fill-opacity="0.4"/>
+<rect class="sweep" x="46" y="80" width="160" height="3" fill="url(#hot)"/>
+<path d="M206 124 H 290 M206 160 H 290" class="dash" stroke="#ff8a4c" stroke-opacity=".7" fill="none"/>
+<rect x="290" y="74" width="170" height="56" rx="10" fill="#140b0e" stroke="#ffb800" stroke-width="1.6"/>
+<text class="mono" x="306" y="97" font-size="11" fill="#e0e0e0">worth reviewing</text>
+<text class="mono" x="306" y="116" font-size="9.5" fill="#8892a0">in plain language</text>
+<rect x="290" y="144" width="170" height="56" rx="10" fill="#140b0e" stroke="#ff3b3b" stroke-width="1.6"/>
+<text class="mono" x="306" y="167" font-size="11" fill="#e0e0e0">quoted answer</text>
+<text class="mono" x="306" y="186" font-size="9.5" fill="#8892a0">checked in the text</text>
+<text class="mono" x="28" y="246" font-size="11" fill="#8892a0">understand before you agree</text>
 
 </svg>

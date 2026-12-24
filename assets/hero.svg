@@ -56,7 +56,7 @@
 <text class="role sans" x="56" y="208" font-size="25" font-style="italic" fill="#e0e0e0" style="animation-delay:0s">Self-updating AI agents in locked-down sandboxes.</text><text class="role sans" x="56" y="208" font-size="25" font-style="italic" fill="#e0e0e0" style="animation-delay:4s">Local-first assistants with a 3D command center.</text><text class="role sans" x="56" y="208" font-size="25" font-style="italic" fill="#e0e0e0" style="animation-delay:8s">Edge hardware that talks without the internet.</text>
 <rect x="56" y="226" width="70" height="3" rx="1.5" fill="#ff3b3b"/>
 <text class="mono" x="56" y="268" font-size="12.5" letter-spacing="3" fill="#8892a0">CHENNAI · B.E. CSE '29 · SATHYABAMA · CGPA 9.12</text>
-<text class="mono" x="56" y="292" font-size="12.5" letter-spacing="3" fill="#8892a0">FOUNDER @ <tspan fill="#ff8a4c">JSAKI INNOVATIONS</tspan></text>
+<text class="mono" x="56" y="292" font-size="12.5" letter-spacing="3" fill="#8892a0">4 INTERNSHIPS · <tspan fill="#ff8a4c">HACKATHON WINNER</tspan></text>
 
 <circle cx="800" cy="165" r="150" fill="url(#glow)"/>
 <g class="r1"><polygon points="902.2,224.0 800.0,283.0 697.8,224.0 697.8,106.0 800.0,47.0 902.2,106.0" fill="none" stroke="#ff3b3b" stroke-opacity=".35" stroke-dasharray="6 10"/></g>

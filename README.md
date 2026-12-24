@@ -3,7 +3,7 @@
 <img src="assets/hero.svg" width="100%" alt="Michael Josewin A: software, AI agents and secure systems"/>
 
 **Open to software, full-stack and AI internships · Chennai / remote**<br/>
-B.E. CSE '29 at Sathyabama (CGPA 9.12) · Founder of JSAKI Innovations · 4 internships · international hackathon winner
+B.E. CSE '29 at Sathyabama (CGPA 9.12) · 4 internships · international hackathon winner
 
 [Selected work](#selected-work) · [How it works](#how-it-works) · [Experience](#experience) · [Stack](#stack) · [Wins](#wins) · [Contact](#contact)
 
@@ -46,6 +46,28 @@ A private, local-first AI assistant with a Three.js 3D command center. A charact
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/card-agreement-lens.svg" width="100%" alt="Agreement Lens: a scanned agreement with flagged clauses and quoted answers"/>
+
+**Agreement Lens** <sup>private</sup><br/>
+Explains contracts, privacy policies and leases in plain language, flags the clauses that matter and answers questions with quotes checked against the document. Web app, API and Chrome extension.
+
+<sub>**92% precision, 100% recall** on 7 hand-labelled samples · works offline · prompt-injection defences</sub>
+
+`React` `Express` `PostgreSQL` `Prisma` `Gemini` `Ollama`
+</td>
+<td width="50%" valign="top">
+<img src="assets/card-luxora.svg" width="100%" alt="LUXORA: four hotels with a moving camera"/>
+
+**LUXORA** <sup>private</sup><br/>
+Four fictional luxury hotels you can walk through in the browser: scroll-driven tours, first-person exploration with real collision, and a demo booking flow.
+
+<sub>**143 FPS median at 1080p** on an RTX 3050 laptop · scripted Blender pipeline · baked lighting</sub>
+
+`Three.js` `React Three Fiber` `TypeScript` `GSAP` `Blender` `PostgreSQL`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <img src="assets/card-lora.svg" width="100%" alt="LoRa vehicle hazard system"/>
 
 **LoRa Vehicle Hazard System** <sup>private</sup><br/>
@@ -56,14 +78,14 @@ Vehicles warn each other about hazards over long-range radio, with no internet. 
 `ESP32` `LoRa` `C++` `Python` `YOLOv8` `OpenCV`
 </td>
 <td width="50%" valign="top">
-<img src="assets/card-farmlink.svg" width="100%" alt="FarmLink marketplace"/>
+<img src="assets/card-bug-finder.svg" width="100%" alt="Bug Finder: agents testing a web page and writing a report"/>
 
-**FarmLink AI**<br/>
-A farmer-to-buyer marketplace: crop listings, buyer requirements, matches that explain themselves, offers and chat, with a multilingual AI assistant for farmers.
+**Bug Finder** <sup>private</sup><br/>
+A team of agents opens a website in a real browser, clicks through it and reports dead buttons, broken links, failing forms and layout faults. Authorised sites only.
 
-<sub>**explainable matching** · image chat · Google sign-in</sub>
+<sub>**every dead click tried twice** · video evidence · regression tracking</sub>
 
-`React` `Node.js` `Express` `Gemini`
+`Python` `Playwright` `FastAPI` `SQLite`
 </td>
 </tr>
 </table>
@@ -99,7 +121,7 @@ The ideas, not the implementation.
 
 - **XR | AR | VR | Metaverse Developer Intern**, InGage Technologies · Jul 2026 · Chennai, hybrid
 - **Full Stack Development Intern**, Cognifyz IT Solutions · Dec 2026 – Jan 2027 · remote
-- **Web Development Intern**, InAmigos Foundation · Dec 2026 – Jan 2027 · remote
+- **Full Stack Intern**, InAmigos Foundation · Dec 2026 – Jan 2027 · remote
 - **Data Analytics Intern**, SoftServe Hub · Aug – Sep 2025 · Best Performer
 </details>
 
@@ -135,6 +157,6 @@ The ideas, not the implementation.
 
 <img src="assets/footer.svg" width="100%" alt="Let's build"/>
 
-[Email](mailto:michaeljosewin.a@gmail.com) · [LinkedIn](https://www.linkedin.com/in/michael-josewin-5453543a1/) · [Portfolio](https://michael-josewin.netlify.app) · [Resume](https://drive.google.com/file/d/1lXWJv1ttyhQlEEeKlDJYr1b7A33tFwye/view)
+[Email](mailto:michaeljosewin2007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/michael-josewin-5453543a1/) · [Portfolio](https://michael-josewin.netlify.app) · [Resume](https://drive.google.com/file/d/1lXWJv1ttyhQlEEeKlDJYr1b7A33tFwye/view)
 
 </div>

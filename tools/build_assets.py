@@ -129,7 +129,7 @@ def hero():
 {role_txt}
 <rect x="56" y="226" width="70" height="3" rx="1.5" fill="{RED}"/>
 <text class="mono" x="56" y="268" font-size="12.5" letter-spacing="3" fill="{MUTED}">CHENNAI · B.E. CSE '29 · SATHYABAMA · CGPA 9.12</text>
-<text class="mono" x="56" y="292" font-size="12.5" letter-spacing="3" fill="{MUTED}">FOUNDER @ <tspan fill="{ORANGE}">JSAKI INNOVATIONS</tspan></text>
+<text class="mono" x="56" y="292" font-size="12.5" letter-spacing="3" fill="{MUTED}">4 INTERNSHIPS · <tspan fill="{ORANGE}">HACKATHON WINNER</tspan></text>
 
 <circle cx="800" cy="165" r="150" fill="url(#glow)"/>
 <g class="r1"><polygon points="{hexagon(118)}" fill="none" stroke="{RED}" stroke-opacity=".35" stroke-dasharray="6 10"/></g>
@@ -148,7 +148,7 @@ def hero():
 def stats():
     w, h = 1000, 150
     items = [("9.12", "CGPA", "B.E. CSE, Sathyabama"),
-             ("4", "INTERNSHIPS", "XR · full stack · web · data"),
+             ("4", "INTERNSHIPS", "XR · full stack · data"),
              ("1st", "INTERNATIONAL", "LUT University hackathon"),
              ("1,354", "AUTOMATED TESTS", "on the Genos agent alone")]
     cells = ""
@@ -253,28 +253,76 @@ def card_lora():
     save("card-lora.svg", frame(CARD_W, CARD_H, body, css, "IOT · EDGE VISION"))
 
 
-def card_farmlink():
+def card_agreement_lens():
     css = """
-.m1{animation:pulse 3s infinite}.m2{animation:pulse 3s 1s infinite}.m3{animation:pulse 3s 2s infinite}
-.bub{animation:bub 6s ease-in-out infinite}
-@keyframes bub{0%,10%{opacity:0;transform:translateY(6px)}20%,80%{opacity:1;transform:none}90%,100%{opacity:0}}
+.sweep{animation:sweep 5s ease-in-out infinite}
+@keyframes sweep{0%,100%{transform:translateY(0)}50%{transform:translateY(104px)}}
+.f1{animation:pulse 2.4s infinite}.f2{animation:pulse 2.4s .8s infinite}
 """
-    rows = ""
-    for i, (crop, y) in enumerate([("Rice", 82), ("Tomato", 128), ("Banana", 174)]):
-        rows += (f'<rect x="40" y="{y}" width="120" height="32" rx="6" fill="#140b0e" stroke="{ORANGE}" stroke-opacity=".6"/>'
-                 f'<text class="mono" x="54" y="{y+20}" font-size="11" fill="{TEXT}">{crop}</text>'
-                 f'<path class="m{i+1}" d="M160 {y+16} C 250 {y+16}, 250 {128+16}, 340 {128+16}" fill="none" stroke="{RED}" stroke-width="1.6" stroke-dasharray="4 5"/>')
+    lines = "".join(
+        f'<rect class="{c}" x="62" y="{y}" width="{lw}" height="7" rx="3.5" fill="{f}" fill-opacity="{o}"/>'
+        for y, lw, f, o, c in [(84, 120, MUTED, .4, ""), (102, 98, MUTED, .4, ""), (120, 126, AMBER, .9, "f1"),
+                               (138, 84, MUTED, .4, ""), (156, 116, RED, .9, "f2"), (174, 104, MUTED, .4, "")])
     body = f"""
-<text class="mono" x="40" y="70" font-size="9.5" fill="{MUTED}">FARMERS</text>
-{rows}
-<rect x="340" y="112" width="120" height="64" rx="10" fill="#140b0e" stroke="{AMBER}" stroke-width="1.6"/>
-<text class="mono" x="400" y="140" font-size="11" fill="{TEXT}" text-anchor="middle">Buyer</text>
-<text class="mono" x="400" y="158" font-size="9.5" fill="{MUTED}" text-anchor="middle">best match</text>
-<g class="bub"><rect x="340" y="62" width="120" height="34" rx="10" fill="{RED}" fill-opacity=".14" stroke="{RED}" stroke-opacity=".6"/>
-<text class="mono" x="400" y="83" font-size="10.5" fill="{TEXT}" text-anchor="middle">EN · TA · HI</text></g>
-<text class="mono" x="28" y="246" font-size="11" fill="{MUTED}">farm to buyer, explained matches, any language</text>
+<rect x="46" y="64" width="160" height="142" rx="10" fill="#120a0c" stroke="{RED}" stroke-width="1.6"/>
+{lines}
+<rect class="sweep" x="46" y="80" width="160" height="3" fill="url(#hot)"/>
+<path d="M206 124 H 290 M206 160 H 290" class="dash" stroke="{ORANGE}" stroke-opacity=".7" fill="none"/>
+<rect x="290" y="74" width="170" height="56" rx="10" fill="#140b0e" stroke="{AMBER}" stroke-width="1.6"/>
+<text class="mono" x="306" y="97" font-size="11" fill="{TEXT}">worth reviewing</text>
+<text class="mono" x="306" y="116" font-size="9.5" fill="{MUTED}">in plain language</text>
+<rect x="290" y="144" width="170" height="56" rx="10" fill="#140b0e" stroke="{RED}" stroke-width="1.6"/>
+<text class="mono" x="306" y="167" font-size="11" fill="{TEXT}">quoted answer</text>
+<text class="mono" x="306" y="186" font-size="9.5" fill="{MUTED}">checked in the text</text>
+<text class="mono" x="28" y="246" font-size="11" fill="{MUTED}">understand before you agree</text>
 """
-    save("card-farmlink.svg", frame(CARD_W, CARD_H, body, css, "MARKETPLACE · AI"))
+    save("card-agreement-lens.svg", frame(CARD_W, CARD_H, body, css, "FULL STACK · DOCUMENT AI"))
+
+
+def card_luxora():
+    css = """
+.cam{animation:cam 8s ease-in-out infinite}
+@keyframes cam{0%,100%{transform:translate(0,0)}33%{transform:translate(118px,-6px)}66%{transform:translate(290px,0)}}
+.w1{animation:pulse 3s infinite}.w2{animation:pulse 3s 1s infinite}.w3{animation:pulse 3s 2s infinite}
+"""
+    def tower(x, y, tw, th, name):
+        wins = "".join(f'<rect class="w{(r+c)%3+1}" x="{x+12+c*18}" y="{y+12+r*18}" width="9" height="9" rx="1.5" fill="{AMBER}"/>'
+                       for r in range((th-12)//18) for c in range((tw-14)//18))
+        return (f'<rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="4" fill="#140b0e" stroke="{ORANGE}" stroke-opacity=".8"/>{wins}'
+                f'<text class="mono" x="{x+tw/2}" y="212" font-size="9.5" fill="{MUTED}" text-anchor="middle">{name}</text>')
+    body = f"""
+{tower(46, 142, 86, 52, 'coast')}{tower(160, 124, 68, 70, 'alpine')}{tower(268, 66, 68, 128, 'city')}{tower(372, 142, 86, 52, 'forest')}
+<path d="M160 124 L194 98 L228 124" fill="none" stroke="{ORANGE}" stroke-opacity=".8"/>
+<line x1="30" y1="194" x2="470" y2="194" stroke="{RED}" stroke-opacity=".4"/>
+<g class="cam"><circle cx="86" cy="182" r="7" fill="{RED}"/><path d="M93 182 l18 -9 v18 z" fill="{RED}" fill-opacity=".45"/></g>
+<text class="mono" x="28" y="246" font-size="11" fill="{MUTED}">four hotels you can walk through in the browser</text>
+"""
+    save("card-luxora.svg", frame(CARD_W, CARD_H, body, css, "REAL-TIME 3D · WEB"))
+
+
+def card_bug_finder():
+    css = """
+.a1{animation:pulse 2.4s infinite}.a2{animation:pulse 2.4s .8s infinite}.a3{animation:pulse 2.4s 1.6s infinite}
+"""
+    agents = ""
+    for i, (t, y) in enumerate([("clicks", 70), ("layout", 118), ("3D", 166)]):
+        agents += (f'<path class="a{i+1}" d="M196 137 C 226 137, 226 {y+16}, 256 {y+16} M340 {y+16} C 366 {y+16}, 366 137, 390 137" fill="none" stroke="{ORANGE}" stroke-width="1.6" stroke-dasharray="4 5"/>'
+                   f'<rect x="256" y="{y}" width="84" height="32" rx="16" fill="#140b0e" stroke="{ORANGE}" stroke-opacity=".8"/>'
+                   f'<text class="mono" x="298" y="{y+20}" font-size="11" fill="{TEXT}" text-anchor="middle">{t}</text>')
+    body = f"""
+<rect x="40" y="76" width="156" height="122" rx="10" fill="#120a0c" stroke="{RED}" stroke-width="1.6"/>
+<line x1="40" y1="98" x2="196" y2="98" stroke="{RED}" stroke-opacity=".5"/>
+<circle cx="54" cy="87" r="3" fill="{RED}"/><circle cx="66" cy="87" r="3" fill="{ORANGE}"/><circle cx="78" cy="87" r="3" fill="{AMBER}"/>
+<rect x="56" y="112" width="90" height="8" rx="4" fill="{MUTED}" fill-opacity=".4"/><rect x="56" y="128" width="64" height="8" rx="4" fill="{MUTED}" fill-opacity=".4"/>
+<rect class="a1" x="56" y="154" width="72" height="26" rx="6" fill="none" stroke="{RED}" stroke-width="2" stroke-dasharray="4 3"/>
+<text class="mono" x="92" y="171" font-size="9.5" fill="{TEXT}" text-anchor="middle">dead</text>
+{agents}
+<rect x="390" y="104" width="76" height="66" rx="8" fill="#140b0e" stroke="{AMBER}" stroke-width="1.6"/>
+<text class="mono" x="428" y="134" font-size="11" fill="{TEXT}" text-anchor="middle">report</text>
+<text class="mono" x="428" y="152" font-size="9.5" fill="{MUTED}" text-anchor="middle">+ video</text>
+<text class="mono" x="28" y="246" font-size="11" fill="{MUTED}">agents click through a site and show what broke</text>
+"""
+    save("card-bug-finder.svg", frame(CARD_W, CARD_H, body, css, "MULTI-AGENT · TESTING"))
 
 
 # ---------------------------------------------------------------- how it works (high level only)
@@ -305,7 +353,7 @@ def experience():
     w, h = 1000, 260
     items = [("JUL 2026", "InGage Technologies", "XR | AR | VR | Metaverse Intern", RED),
              ("DEC 26 – JAN 27", "Cognifyz IT Solutions", "Full Stack Development Intern", ORANGE),
-             ("DEC 26 – JAN 27", "InAmigos Foundation", "Web Development Intern", AMBER),
+             ("DEC 26 – JAN 27", "InAmigos Foundation", "Full Stack Intern", AMBER),
              ("AUG – SEP 2025", "SoftServe Hub", "Data Analytics · Best Performer", PINK)]
     css = ".tl{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.4s ease-out .2s forwards}@keyframes draw{to{stroke-dashoffset:0}}"
     body = f'<line class="tl" x1="60" y1="130" x2="940" y2="130" stroke="url(#fireh)" stroke-width="2"/>'
@@ -354,10 +402,10 @@ def wins():
 # ---------------------------------------------------------------- stack
 def stack():
     rows = [("LANGUAGES", ["Python", "TypeScript", "JavaScript", "Java", "C++", "C", "SQL"]),
-            ("WEB", ["React", "Vite", "Node.js", "Express", "FastAPI", "Tailwind"]),
+            ("WEB", ["React", "Vite", "Node.js", "Express", "FastAPI", "Tailwind", "GSAP"]),
             ("3D · XR", ["Three.js", "React Three Fiber", "three-vrm", "Unity", "Blender"]),
             ("AI · VISION", ["Ollama", "Local LLMs", "RAG", "Gemini", "YOLOv8", "OpenCV"]),
-            ("DATA", ["PostgreSQL", "SQLite", "MongoDB", "Firebase"]),
+            ("DATA", ["PostgreSQL", "Prisma", "SQLite", "MongoDB", "Firebase"]),
             ("SECURITY · OPS", ["Docker hardening", "WebAuthn", "OAuth 2.0", "Linux", "AWS", "Playwright"]),
             ("EMBEDDED", ["ESP32", "LoRa", "Bluetooth LE", "PlatformIO"])]
     w = 1000
@@ -403,7 +451,8 @@ def divider():
 
 
 if __name__ == "__main__":
-    hero(); stats(); card_genos_agent(); card_genos_room(); card_lora(); card_farmlink()
+    hero(); stats(); card_genos_agent(); card_genos_room(); card_lora()
+    card_agreement_lens(); card_luxora(); card_bug_finder()
     flow("flow-genos-agent.svg", "GENOS AGENT · HOW A CHANGE SHIPS",
          [("Ask", "plain request"), ("Plan", "agents split work"), ("Build", "isolated copy"),
           ("Prove", "tests + review"), ("Approve", "owner only"), ("Apply", "with recovery")],
