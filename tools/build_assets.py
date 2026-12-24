@@ -351,7 +351,7 @@ def flow(name, label, steps, foot):
 # ---------------------------------------------------------------- experience timeline
 def experience():
     w, h = 1000, 260
-    items = [("JUL 2026", "InGage Technologies", "XR | AR | VR | Metaverse Intern", RED),
+    items = [("JUN – JUL 2026", "InGage Technologies", "XR | AR | VR | Metaverse Intern", RED),
              ("DEC 26 – JAN 27", "Cognifyz IT Solutions", "Full Stack Development Intern", ORANGE),
              ("DEC 26 – JAN 27", "InAmigos Foundation", "Full Stack Intern", AMBER),
              ("AUG – SEP 2025", "SoftServe Hub", "Data Analytics · Best Performer", PINK)]

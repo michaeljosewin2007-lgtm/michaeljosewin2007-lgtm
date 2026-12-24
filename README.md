@@ -119,7 +119,7 @@ The ideas, not the implementation.
 <details>
 <summary>The list, in text</summary>
 
-- **XR | AR | VR | Metaverse Developer Intern**, InGage Technologies · Jul 2026 · Chennai, hybrid
+- **XR | AR | VR | Metaverse Developer Intern**, InGage Technologies · Jun – Jul 2026 · Chennai, hybrid
 - **Full Stack Development Intern**, Cognifyz IT Solutions · Dec 2026 – Jan 2027 · remote
 - **Full Stack Intern**, InAmigos Foundation · Dec 2026 – Jan 2027 · remote
 - **Data Analytics Intern**, SoftServe Hub · Aug – Sep 2025 · Best Performer
