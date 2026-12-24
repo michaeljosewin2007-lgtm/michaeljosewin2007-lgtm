@@ -26,7 +26,7 @@ The code behind my main projects lives in **private repositories**. This page sh
 <td width="50%" valign="top">
 <img src="assets/card-genos-agent.svg" width="100%" alt="Genos agent diagram"/>
 
-**Genos Agent** <sup>completed · private</sup><br/>
+**Genos Agent** <sup>private</sup><br/>
 A self-updating AI agent. A team of agents plans, builds and reviews a change, even to Genos itself, inside a sealed sandbox. The change only lands after the owner approves that exact change.
 
 <sub>**1,354 automated tests** · locked-down containers · owner verification · restart recovery</sub>
@@ -36,7 +36,7 @@ A self-updating AI agent. A team of agents plans, builds and reviews a change, e
 <td width="50%" valign="top">
 <img src="assets/card-genos-room.svg" width="100%" alt="Genos assistant 3D room"/>
 
-**Genos Assistant** <sup>completed · private</sup><br/>
+**Genos Assistant** <sup>private</sup><br/>
 A private, local-first AI assistant with a Three.js 3D command center. A character walks to wall screens showing your mail, calendar, tasks and news, and speaks the answers.
 
 <sub>**runs on a local LLM** · read-only account access · approval queue · audit log</sub>
@@ -48,7 +48,7 @@ A private, local-first AI assistant with a Three.js 3D command center. A charact
 <td width="50%" valign="top">
 <img src="assets/card-lora.svg" width="100%" alt="LoRa vehicle hazard system"/>
 
-**LoRa Vehicle Hazard System** <sup>completed · private</sup><br/>
+**LoRa Vehicle Hazard System** <sup>private</sup><br/>
 Vehicles warn each other about hazards over long-range radio, with no internet. A camera pipeline spots risk ahead and a small solar-assisted tag broadcasts the warning.
 
 <sub>**0 packets lost on the hardware bench test** · patent write-up · startup deck</sub>
@@ -58,7 +58,7 @@ Vehicles warn each other about hazards over long-range radio, with no internet. 
 <td width="50%" valign="top">
 <img src="assets/card-farmlink.svg" width="100%" alt="FarmLink marketplace"/>
 
-**FarmLink AI** <sup>completed</sup><br/>
+**FarmLink AI**<br/>
 A farmer-to-buyer marketplace: crop listings, buyer requirements, matches that explain themselves, offers and chat, with a multilingual AI assistant for farmers.
 
 <sub>**explainable matching** · image chat · Google sign-in</sub>
