@@ -157,6 +157,6 @@ The ideas, not the implementation.
 
 <img src="assets/footer.svg" width="100%" alt="Let's build"/>
 
-[Email](mailto:michaeljosewin2007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/michael-josewin-5453543a1/) · [Portfolio](https://michael-josewin.netlify.app) · [Resume](https://drive.google.com/file/d/1lXWJv1ttyhQlEEeKlDJYr1b7A33tFwye/view)
+[Email](mailto:michaeljosewin2007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/michael-josewin-5453543a1/) · [Portfolio](https://michael-josewin.netlify.app)
 
 </div>
