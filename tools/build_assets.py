@@ -150,7 +150,7 @@ def stats():
     items = [("9.12", "CGPA", "B.E. CSE, Sathyabama"),
              ("4", "INTERNSHIPS", "XR · full stack · data"),
              ("1st", "INTERNATIONAL", "LUT University hackathon"),
-             ("1,354", "AUTOMATED TESTS", "on the Genos agent alone")]
+             ("1,600+", "AUTOMATED TESTS", "on the Genos agent alone")]
     cells = ""
     cw = w / 4
     for i, (big, lab, sub) in enumerate(items):
@@ -253,30 +253,102 @@ def card_lora():
     save("card-lora.svg", frame(CARD_W, CARD_H, body, css, "IOT · EDGE VISION"))
 
 
-def card_agreement_lens():
+def card_voca():
     css = """
-.sweep{animation:sweep 5s ease-in-out infinite}
-@keyframes sweep{0%,100%{transform:translateY(0)}50%{transform:translateY(104px)}}
-.f1{animation:pulse 2.4s infinite}.f2{animation:pulse 2.4s .8s infinite}
+.wv{animation:wv 1.1s ease-in-out infinite alternate}
+@keyframes wv{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+.on{animation:pulse 2s ease-in-out infinite}
 """
-    lines = "".join(
-        f'<rect class="{c}" x="62" y="{y}" width="{lw}" height="7" rx="3.5" fill="{f}" fill-opacity="{o}"/>'
-        for y, lw, f, o, c in [(84, 120, MUTED, .4, ""), (102, 98, MUTED, .4, ""), (120, 126, AMBER, .9, "f1"),
-                               (138, 84, MUTED, .4, ""), (156, 116, RED, .9, "f2"), (174, 104, MUTED, .4, "")])
+    bars = "".join(f'<rect class="wv" x="{196+i*11}" y="{137-hh/2}" width="5" height="{hh}" rx="2.5" fill="{ORANGE}" style="transform-origin:{198+i*11}px 137px;animation-delay:{i*.13:.2f}s"/>'
+                   for i, hh in enumerate([18, 34, 52, 30, 60, 40, 54, 26, 16]))
     body = f"""
-<rect x="46" y="64" width="160" height="142" rx="10" fill="#120a0c" stroke="{RED}" stroke-width="1.6"/>
-{lines}
-<rect class="sweep" x="46" y="80" width="160" height="3" fill="url(#hot)"/>
-<path d="M206 124 H 290 M206 160 H 290" class="dash" stroke="{ORANGE}" stroke-opacity=".7" fill="none"/>
-<rect x="290" y="74" width="170" height="56" rx="10" fill="#140b0e" stroke="{AMBER}" stroke-width="1.6"/>
-<text class="mono" x="306" y="97" font-size="11" fill="{TEXT}">worth reviewing</text>
-<text class="mono" x="306" y="116" font-size="9.5" fill="{MUTED}">in plain language</text>
-<rect x="290" y="144" width="170" height="56" rx="10" fill="#140b0e" stroke="{RED}" stroke-width="1.6"/>
-<text class="mono" x="306" y="167" font-size="11" fill="{TEXT}">quoted answer</text>
-<text class="mono" x="306" y="186" font-size="9.5" fill="{MUTED}">checked in the text</text>
-<text class="mono" x="28" y="246" font-size="11" fill="{MUTED}">understand before you agree</text>
+<rect x="62" y="66" width="82" height="142" rx="14" fill="#120a0c" stroke="{RED}" stroke-width="1.6"/>
+<circle class="on" cx="103" cy="128" r="24" fill="none" stroke="{AMBER}" stroke-width="3"/><circle cx="103" cy="128" r="13" fill="{RED}" fill-opacity=".7"/>
+<text class="mono" x="103" y="182" font-size="9.5" fill="{TEXT}" text-anchor="middle">agent on</text>
+<path d="M150 137 H 186 M300 137 H 336" class="dash" stroke="{RED}" stroke-opacity=".7" fill="none"/>
+{bars}
+<text class="mono" x="242" y="196" font-size="9.5" fill="{MUTED}" text-anchor="middle">bluetooth</text>
+<rect x="340" y="92" width="112" height="76" rx="7" fill="#140b0e" stroke="{AMBER}" stroke-width="1.6"/>
+<path d="M328 178 H 464 L 456 188 H 336 Z" fill="#140b0e" stroke="{AMBER}" stroke-width="1.6"/>
+<text class="mono" x="396" y="126" font-size="11" fill="{TEXT}" text-anchor="middle">voice AI</text>
+<text class="mono" x="396" y="145" font-size="9.5" fill="{MUTED}" text-anchor="middle">+ summary</text>
+<text class="mono" x="28" y="246" font-size="11" fill="{MUTED}">picks up when you can't, and takes a message</text>
 """
-    save("card-agreement-lens.svg", frame(CARD_W, CARD_H, body, css, "FULL STACK · DOCUMENT AI"))
+    save("card-voca.svg", frame(CARD_W, CARD_H, body, css, "VOICE AI · ANDROID"))
+
+
+def card_sentinel():
+    css = """
+.good{animation:good 4s ease-in-out infinite}
+@keyframes good{0%{transform:translate(0,0);opacity:0}12%{opacity:1}85%{opacity:1}100%{transform:translate(316px,0);opacity:0}}
+.bad{animation:bad 4s ease-in-out 1s infinite}
+@keyframes bad{0%{transform:translate(0,0);opacity:0}12%{opacity:1}45%,80%{transform:translate(116px,0);opacity:1}100%{transform:translate(116px,0);opacity:0}}
+.sh{animation:pulse 2.4s infinite}
+"""
+    body = f"""
+<text class="mono" x="40" y="86" font-size="9.5" fill="{MUTED}">WEB · MAIL · PDF</text>
+<line x1="40" y1="112" x2="460" y2="112" class="dash" stroke="{ORANGE}" stroke-opacity=".5"/>
+<line x1="40" y1="172" x2="200" y2="172" class="dash" stroke="{RED}" stroke-opacity=".5"/>
+<path d="M250 66 l52 17 v46 c0 36 -24 58 -52 70 c-28 -12 -52 -34 -52 -70 v-46 z" fill="#140b0e" stroke="{RED}" stroke-width="2.2"/>
+<path class="sh" d="M250 80 l39 13 v36 c0 28 -18 45 -39 55 c-21 -10 -39 -27 -39 -55 v-36 z" fill="none" stroke="{AMBER}" stroke-width="1.4"/>
+<text class="mono" x="250" y="140" font-size="11" font-weight="700" fill="{TEXT}" text-anchor="middle">CHECK</text>
+<g class="good"><rect x="44" y="103" width="30" height="18" rx="4" fill="{AMBER}"/><text class="mono" x="59" y="116" font-size="10" font-weight="700" text-anchor="middle" fill="{BG}">ok</text></g>
+<g class="bad"><rect x="44" y="163" width="30" height="18" rx="4" fill="{RED}"/><text class="mono" x="59" y="176" font-size="10" font-weight="700" text-anchor="middle" fill="{BG}">!!</text></g>
+<rect x="368" y="142" width="92" height="50" rx="10" fill="#140b0e" stroke="{ORANGE}" stroke-width="1.6"/>
+<text class="mono" x="414" y="164" font-size="11" fill="{TEXT}" text-anchor="middle">your AI</text>
+<text class="mono" x="414" y="181" font-size="9.5" fill="{MUTED}" text-anchor="middle">+ tools</text>
+<path d="M414 118 V 138" class="dash" stroke="{ORANGE}" stroke-opacity=".7"/>
+<text class="mono" x="28" y="246" font-size="11" fill="{MUTED}">verify the input, control the actions</text>
+"""
+    save("card-sentinel.svg", frame(CARD_W, CARD_H, body, css, "LLM SECURITY · GATEWAY"))
+
+
+def card_monitor():
+    css = """
+.sw{transform-origin:140px 138px;animation:spin 5s linear infinite}
+.b1{animation:pulse 2.2s infinite}.b2{animation:pulse 2.2s .7s infinite}.b3{animation:pulse 2.2s 1.4s infinite}
+"""
+    rows = ""
+    for i, (v, col) in enumerate([(94, RED), (71, ORANGE), (48, AMBER), (22, MUTED)]):
+        y = 78 + i * 33
+        rows += (f'<text class="mono" x="262" y="{y+12}" font-size="10.5" fill="{MUTED}">CVE</text>'
+                 f'<rect x="294" y="{y+3}" width="130" height="9" rx="4.5" fill="#1c1216"/>'
+                 f'<rect x="294" y="{y+3}" width="{v*1.3:.0f}" height="9" rx="4.5" fill="{col}"/>'
+                 f'<text class="mono" x="436" y="{y+12}" font-size="10.5" fill="{TEXT}">{v}</text>')
+    body = f"""
+<circle cx="140" cy="138" r="70" fill="#120a0c" stroke="{RED}" stroke-width="1.6"/>
+<ellipse cx="140" cy="138" rx="30" ry="70" fill="none" stroke="{RED}" stroke-opacity=".4"/>
+<path d="M70 138 H 210 M80 104 H 200 M80 172 H 200" stroke="{RED}" stroke-opacity=".35" fill="none"/>
+<path class="sw" d="M140 138 L 140 68 A 70 70 0 0 1 189 88 Z" fill="{ORANGE}" fill-opacity=".28"/>
+<circle class="b1" cx="112" cy="112" r="5" fill="{AMBER}"/><circle class="b2" cx="168" cy="126" r="5" fill="{RED}"/><circle class="b3" cx="134" cy="178" r="5" fill="{ORANGE}"/>
+{rows}
+<text class="mono" x="28" y="246" font-size="11" fill="{MUTED}">what is being attacked, and what to fix first</text>
+"""
+    save("card-monitor.svg", frame(CARD_W, CARD_H, body, css, "THREAT INTELLIGENCE"))
+
+
+def card_voidbound():
+    css = """
+.ship{animation:ship 7s ease-in-out infinite}
+@keyframes ship{0%,100%{transform:translate(0,0)}50%{transform:translate(150px,-10px)}}
+.fl{animation:pulse .5s infinite}.star{animation:pulse 3s infinite}
+.boss{animation:pulse 1.8s infinite}
+"""
+    stars = "".join(f'<circle class="star" cx="{x}" cy="{y}" r="1.6" fill="{TEXT}" style="animation-delay:{i*.4:.1f}s"/>'
+                    for i, (x, y) in enumerate([(60, 74), (140, 62), (210, 84), (300, 66), (360, 92), (94, 104), (270, 104)]))
+    stops = "".join(f'<circle cx="{56+i*62}" cy="192" r="4.5" fill="{CARD}" stroke="{ORANGE}" stroke-width="1.8"/>' for i in range(6))
+    body = f"""
+{stars}
+<line x1="40" y1="192" x2="450" y2="192" class="dash" stroke="{RED}" stroke-opacity=".5"/>{stops}
+<g class="ship"><path d="M80 146 L 100 130 H 160 L 190 146 L 160 160 H 96 Z" fill="#140b0e" stroke="{RED}" stroke-width="2"/>
+<path d="M150 134 L 174 145 H 146 Z" fill="{AMBER}" fill-opacity=".8"/>
+<path class="fl" d="M80 146 L 56 139 V 153 Z" fill="{ORANGE}"/>
+<circle cx="112" cy="146" r="3" fill="{AMBER}"/><circle cx="124" cy="146" r="3" fill="{AMBER}"/><circle cx="136" cy="146" r="3" fill="{AMBER}"/></g>
+<g class="boss"><path d="M430 142 l16 26 l-16 26 l-16 -26 z" fill="#140b0e" stroke="{PINK}" stroke-width="2.2"/><circle cx="430" cy="168" r="5" fill="{PINK}"/></g>
+<text class="mono" x="430" y="214" font-size="9.5" fill="{MUTED}" text-anchor="middle">boss</text>
+<text class="mono" x="28" y="246" font-size="11" fill="{MUTED}">one more house, or back to the ship?</text>
+"""
+    save("card-voidbound.svg", frame(CARD_W, CARD_H, body, css, "CO-OP GAME · ROBLOX"))
 
 
 def card_luxora():
@@ -298,31 +370,6 @@ def card_luxora():
 <text class="mono" x="28" y="246" font-size="11" fill="{MUTED}">four hotels you can walk through in the browser</text>
 """
     save("card-luxora.svg", frame(CARD_W, CARD_H, body, css, "REAL-TIME 3D · WEB"))
-
-
-def card_bug_finder():
-    css = """
-.a1{animation:pulse 2.4s infinite}.a2{animation:pulse 2.4s .8s infinite}.a3{animation:pulse 2.4s 1.6s infinite}
-"""
-    agents = ""
-    for i, (t, y) in enumerate([("clicks", 70), ("layout", 118), ("3D", 166)]):
-        agents += (f'<path class="a{i+1}" d="M196 137 C 226 137, 226 {y+16}, 256 {y+16} M340 {y+16} C 366 {y+16}, 366 137, 390 137" fill="none" stroke="{ORANGE}" stroke-width="1.6" stroke-dasharray="4 5"/>'
-                   f'<rect x="256" y="{y}" width="84" height="32" rx="16" fill="#140b0e" stroke="{ORANGE}" stroke-opacity=".8"/>'
-                   f'<text class="mono" x="298" y="{y+20}" font-size="11" fill="{TEXT}" text-anchor="middle">{t}</text>')
-    body = f"""
-<rect x="40" y="76" width="156" height="122" rx="10" fill="#120a0c" stroke="{RED}" stroke-width="1.6"/>
-<line x1="40" y1="98" x2="196" y2="98" stroke="{RED}" stroke-opacity=".5"/>
-<circle cx="54" cy="87" r="3" fill="{RED}"/><circle cx="66" cy="87" r="3" fill="{ORANGE}"/><circle cx="78" cy="87" r="3" fill="{AMBER}"/>
-<rect x="56" y="112" width="90" height="8" rx="4" fill="{MUTED}" fill-opacity=".4"/><rect x="56" y="128" width="64" height="8" rx="4" fill="{MUTED}" fill-opacity=".4"/>
-<rect class="a1" x="56" y="154" width="72" height="26" rx="6" fill="none" stroke="{RED}" stroke-width="2" stroke-dasharray="4 3"/>
-<text class="mono" x="92" y="171" font-size="9.5" fill="{TEXT}" text-anchor="middle">dead</text>
-{agents}
-<rect x="390" y="104" width="76" height="66" rx="8" fill="#140b0e" stroke="{AMBER}" stroke-width="1.6"/>
-<text class="mono" x="428" y="134" font-size="11" fill="{TEXT}" text-anchor="middle">report</text>
-<text class="mono" x="428" y="152" font-size="9.5" fill="{MUTED}" text-anchor="middle">+ video</text>
-<text class="mono" x="28" y="246" font-size="11" fill="{MUTED}">agents click through a site and show what broke</text>
-"""
-    save("card-bug-finder.svg", frame(CARD_W, CARD_H, body, css, "MULTI-AGENT · TESTING"))
 
 
 # ---------------------------------------------------------------- how it works (high level only)
@@ -401,11 +448,11 @@ def wins():
 
 # ---------------------------------------------------------------- stack
 def stack():
-    rows = [("LANGUAGES", ["Python", "TypeScript", "JavaScript", "Java", "C++", "C", "SQL"]),
+    rows = [("LANGUAGES", ["Python", "TypeScript", "JavaScript", "Java", "C++", "C", "Kotlin", "SQL", "Luau"]),
             ("WEB", ["React", "Vite", "Node.js", "Express", "FastAPI", "Tailwind", "GSAP"]),
             ("3D · XR", ["Three.js", "React Three Fiber", "three-vrm", "Unity", "Blender"]),
-            ("AI · VISION", ["Ollama", "Local LLMs", "RAG", "Gemini", "YOLOv8", "OpenCV"]),
-            ("DATA", ["PostgreSQL", "Prisma", "SQLite", "MongoDB", "Firebase"]),
+            ("AI · VISION", ["Ollama", "Local LLMs", "RAG", "Gemini", "Pipecat", "YOLOv8", "OpenCV"]),
+            ("DATA", ["PostgreSQL", "SQLite", "MongoDB", "Redis"]),
             ("SECURITY · OPS", ["Docker hardening", "WebAuthn", "OAuth 2.0", "Linux", "AWS", "Playwright"]),
             ("EMBEDDED", ["ESP32", "LoRa", "Bluetooth LE", "PlatformIO"])]
     w = 1000
@@ -452,7 +499,7 @@ def divider():
 
 if __name__ == "__main__":
     hero(); stats(); card_genos_agent(); card_genos_room(); card_lora()
-    card_agreement_lens(); card_luxora(); card_bug_finder()
+    card_voca(); card_sentinel(); card_monitor(); card_voidbound(); card_luxora()
     flow("flow-genos-agent.svg", "GENOS AGENT · HOW A CHANGE SHIPS",
          [("Ask", "plain request"), ("Plan", "agents split work"), ("Build", "isolated copy"),
           ("Prove", "tests + review"), ("Approve", "owner only"), ("Apply", "with recovery")],
