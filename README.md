@@ -26,7 +26,7 @@ The code behind most of my main projects lives in **private repositories**. This
 <td width="50%" valign="top">
 <img src="assets/card-genos-agent.svg" width="100%" alt="Genos agent diagram"/>
 
-**Genos Agent** <sup>private</sup><br/>
+**Genos Agent**<br/>
 A self-updating AI agent. A team of agents plans, builds and reviews a change, even to Genos itself, inside a sealed sandbox. The change only lands after the owner approves that exact change.
 
 <sub>**1,600+ automated tests** · locked-down containers · owner verification · restart recovery</sub>
@@ -36,7 +36,7 @@ A self-updating AI agent. A team of agents plans, builds and reviews a change, e
 <td width="50%" valign="top">
 <img src="assets/card-voca.svg" width="100%" alt="Voca: phone, Bluetooth and voice AI on a laptop"/>
 
-**Voca** <sup>private</sup><br/>
+**Voca**<br/>
 An AI receptionist that answers phone calls. The laptop acts as the phone's Bluetooth headset, which gets around Android's call-audio limits. It talks to the caller, then saves a checked summary and the recording.
 
 <sub>**answers real calls** · no rented number · tells callers it is an AI</sub>
@@ -58,7 +58,7 @@ A firewall against LLM prompt injection. It tracks where every text came from, d
 <td width="50%" valign="top">
 <img src="assets/card-monitor.svg" width="100%" alt="Monitor The Situation: a globe and ranked vulnerabilities"/>
 
-**Monitor The Situation** <sup>private</sup><br/>
+**Monitor The Situation**<br/>
 A cyber threat intelligence dashboard. It collects public sources, links related reports, ranks vulnerabilities with a score that explains itself and answers questions with cited sources.
 
 <sub>**36 live sources, 40,000+ vulnerabilities** · RAG assistant · runs on one computer</sub>
@@ -70,7 +70,7 @@ A cyber threat intelligence dashboard. It collects public sources, links related
 <td width="50%" valign="top">
 <img src="assets/card-genos-room.svg" width="100%" alt="Genos assistant 3D room"/>
 
-**Genos Assistant** <sup>private</sup><br/>
+**Genos Assistant**<br/>
 A private, local-first AI assistant with a Three.js 3D command center. A character walks to wall screens showing your mail, calendar, tasks and news, and speaks the answers.
 
 <sub>**runs on a local LLM** · read-only account access · approval queue · audit log</sub>
@@ -80,7 +80,7 @@ A private, local-first AI assistant with a Three.js 3D command center. A charact
 <td width="50%" valign="top">
 <img src="assets/card-lora.svg" width="100%" alt="LoRa vehicle hazard system"/>
 
-**LoRa Vehicle Hazard System** <sup>private</sup><br/>
+**LoRa Vehicle Hazard System**<br/>
 Vehicles warn each other about hazards over long-range radio, with no internet. A camera pipeline spots risk ahead and a small solar-assisted tag broadcasts the warning.
 
 <sub>**0 packets lost on the hardware bench test** · patent write-up · startup deck</sub>
@@ -92,7 +92,7 @@ Vehicles warn each other about hazards over long-range radio, with no internet. 
 <td width="50%" valign="top">
 <img src="assets/card-voidbound.svg" width="100%" alt="VOIDBOUND: a ship flying past stops to a boss"/>
 
-**VOIDBOUND** <sup>private</sup><br/>
+**VOIDBOUND**<br/>
 A co-op survival game for 1 to 5 players on Roblox. Fly an armoured ship through six regions, choose where to land, search for loot and fight the final boss.
 
 <sub>**server-authoritative** · delay-compensated combat · locked player saves</sub>
@@ -102,7 +102,7 @@ A co-op survival game for 1 to 5 players on Roblox. Fly an armoured ship through
 <td width="50%" valign="top">
 <img src="assets/card-luxora.svg" width="100%" alt="LUXORA: four hotels with a moving camera"/>
 
-**LUXORA** <sup>private</sup><br/>
+**LUXORA**<br/>
 Four fictional luxury hotels you can walk through in the browser: scroll-driven tours, first-person exploration with real collision, and a demo booking flow.
 
 <sub>**143 FPS median at 1080p** on an RTX 3050 laptop · scripted Blender pipeline · baked lighting</sub>
