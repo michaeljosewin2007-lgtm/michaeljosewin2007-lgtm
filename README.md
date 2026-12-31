@@ -15,7 +15,7 @@ B.E. CSE '29 at Sathyabama (CGPA 9.12) · 4 internships · international hackath
 
 I build software that is **intelligent, reliable and secure**: AI agents that can change code but never without permission, a private assistant that lives in a 3D room, and edge hardware that keeps working when the internet doesn't. Python and TypeScript by default, C++ when it has to run on a chip. I'm also exploring cybersecurity, because I want to know how systems break before I ship them.
 
-The code behind most of my main projects lives in **private repositories**. This page shows what they do and roughly how they work; walkthroughs and demos are available on request.
+This page shows what my main projects do and roughly how they work; walkthroughs and demos are available on request.
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -48,7 +48,7 @@ An AI receptionist that answers phone calls. The laptop acts as the phone's Blue
 <td width="50%" valign="top">
 <img src="assets/card-sentinel.svg" width="100%" alt="Sentinel AI: a shield checking what an AI reads"/>
 
-**Sentinel AI** <sup><a href="https://github.com/michaeljosewin2007-lgtm/sentinel-ai">public repo</a></sup><br/>
+**Sentinel AI**<br/>
 A firewall against LLM prompt injection. It tracks where every text came from, denies agent tools by default and checks answers before they leave, so risky actions need a person even when an attack goes undetected.
 
 <sub>**408 automated tests** · trust labels · approvals · published detection limits</sub>
